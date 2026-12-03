@@ -1,0 +1,14 @@
+// Configuración de Cloudflare para la web de Clinder (solo archivos estáticos).
+{
+  "name": "clinder-web",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    // Las direcciones que no existen muestran 404.html (con código 404).
+    "not_found_handling": "404-page"
+  },
+  // Única dirección pública: clinderapp.com. Sin direcciones técnicas workers.dev.
+  "routes": [{ "pattern": "clinderapp.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
