@@ -93,3 +93,20 @@ details > div p { margin: 0 0 8px; }
 .dot { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0; }
 footer { margin-top: 56px; color: var(--dim); font-size: 13px; display: flex; gap: 16px; flex-wrap: wrap; }
 footer a { color: var(--dim); }
+
+/* Portada con imágenes de la app */
+.hero-img { display: block; width: 270px; height: auto; margin: 36px auto 8px; filter: drop-shadow(0 24px 60px rgba(62, 230, 168, .16)); }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 200px)); justify-content: center; gap: 18px; margin: 44px 0 8px; }
+.shots figure { margin: 0; text-align: center; }
+.shots img { display: block; width: 100%; height: auto; }
+.shots figcaption { margin-top: 14px; font-weight: 700; font-size: 15px; line-height: 1.35; text-wrap: balance; }
+@media (min-width: 900px) {
+  main.home { max-width: 1000px; }
+  .home .hero { display: grid; grid-template-columns: 1fr 320px; gap: 72px; align-items: center; margin-top: 28px; }
+  .home h1 { font-size: 52px; letter-spacing: -2px; margin: 0 0 14px; line-height: 1.08; }
+  .home .lead { font-size: 18px; }
+  .hero-img { width: 310px; margin: 0 auto; }
+  .shots { grid-template-columns: repeat(2, 240px); gap: 88px; margin: 72px 0 24px; }
+  .shots figcaption { font-size: 17px; }
+  .home .body { max-width: 680px; margin: 0 auto; }
+}
